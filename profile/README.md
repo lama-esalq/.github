@@ -1,0 +1,10 @@
+*English bellow*
+
+## 🐀 Quem somos? 🐀
+O Laboratório de Mamíferos é coordenado pelo Prof. Alexandre Reis Percequillo e está localizado no Laboratório de Vertebrados, do Departamento de Ciências Biológicas da Escola Superior de Agricultura “Luiz de Queiroz” da Universidade de São Paulo (ESALQ-USP), em Piracicaba, São Paulo.
+Nossa missão é gerar conhecimento por meio de pesquisas científicas relacionadas à taxonomia, sistemática, evolução e biogeografia de mamíferos Neotropicais, com ênfase nas diversas linhagens da Ordem Rodentia. Esta ordem reúne diversas espécies de animais de pequeno a médio porte, como ratos, ratos-de-espinho, preás, chinchilas, ratões-do-banhado, ouriços, entre outros. O estudo destes temas neste grupo tão especioso, tem enorme importância para o entendimento dos diversos níveis da biodiversidade e sua origem no Brasil. Além de descobertas científicas relevantes para as Ciências Biológicas, temos por objetivo formar recursos humanos nessa área, e promover a difusão deste conhecimento para a sociedade.
+
+
+## 🐀 Who we are? 🐀
+The Laboratório de Mamíferos is coordinated by Prof. Alexandre Reis Percequillo and is located at the Laboratório de Vertebrados, of the Departamento de Ciências Biológicas of the Escola Superior de Agricultura “Luiz de Queiroz”, Universidade de São Paulo (ESALQ-USP), in Piracicaba, São Paulo.
+Our mission is to produce knowledge through scientific research on taxonomy, systematics, evolution and biogeography of Neotropical mammals, with emphasis on the lineages of the Order Rodentia. This order assemblesseveral species of smal to medium animals, as rats, spiny-rats, guinea-pigs, chinchilas, nutrias, porcupines and others. The sudy of these in such a speciose group, has great importance to the understanding of the diferente levels of biodiversity and its origin in Brazil. Along with these relevant scientific discoveries, we also aim to foster the development of human resources in this area of knowledge, and to promote the diffusion of this knowledge to the society.
